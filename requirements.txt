@@ -1,1 +1,2 @@
-streamlit>=1.36.0\nopenai>=1.40.0\n
+streamlit>=1.36.0
+openai>=1.40.0
